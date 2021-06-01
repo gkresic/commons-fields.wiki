@@ -1,5 +1,3 @@
-# Motivation
-
 Working with complex object graphs in today's apps poses many challenges.
 
 Consider this simple data model:
