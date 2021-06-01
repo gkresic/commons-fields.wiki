@@ -133,8 +133,8 @@ As you can see, besides `Field` class which is simple enum + boilerplate (and I'
 [suggestions](https://github.com/gkresic/commons-fields/issues) on how to implement this better in Java), only concrete
 method that objects are supposed to implement is `pull`.
 
-Requirement from this method is that it should copy ('pull') attribute(s) referenced by specified field from another
-instance obeying following rules:
+Requirement from this method is that it should copy ('pull') attribute(s) referenced by specified `field` from another
+instance (`other`) obeying following rules:
 
 * if `other == this`, don't copy anything, just return current value
 * if `graph == null`, pull whole sub-tree for every sub-object
@@ -152,7 +152,8 @@ pull(HasFields, Supplier, Consumer, Function)
 ```
 
 Given default methods accept `other` and supplier/consumer pair for field's attribute, optionally with mapper function
-(used in above example to deep-clone pulled values).
+(used in above example to deep-clone pulled values). Also, if using mapper function for deep-cloning, consider using
+specialized `clone` which know how to extract sub-tree from `graph`, cloning whole sub-tree if `graph` is `null`.
 
 Implementing `field` selector as `switch` statement will ensure we'll get warning if we miss any field which is very useful
 when adding *new* fields and tracing where in your code base you should add logic specific to that field.
