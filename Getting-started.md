@@ -1,7 +1,6 @@
-In this implementation, proposed design pattern is implemented as Java interfaces with default methods giving
-implementing objects multiple methods for working with their own attributes. Attributes (properties) of each object are
-references by "fields", usually one field referencing one object's attribute but there is nothing preventing you to
-reference multiple attributes with a single field.
+In this implementation, proposed design pattern is implemented as several Java interfaces with many default methods giving
+implementing objects support for working with their own attributes (properties). Attributes of each object are
+referenced by "fields" where one field references exactly one object's attribute.
 
 Fields are implemented as custom enum classes which implement `FieldEnum` interface and there should be one such declaration
 for every type of object. Due to some short-comings of Java language (like enum classes being final) there is some
