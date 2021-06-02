@@ -2,3 +2,4 @@
 - [[Motivation]]
 - [[Getting started | Getting-started]]
 - [[Declaring graphs | Declaring-graphs]]
+- [[ Supported operations | Supported-operations]]
