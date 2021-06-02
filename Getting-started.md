@@ -8,7 +8,7 @@ unfortunate boilerplate code needed for every field enum declaration, but fortun
 be safely copy/pasted.
 
 For declaring "field graph" which will define which fields in object and its sub objects we want to reference we'll use
-`FieldGraph` - immutable hierarchical set with some useful builder patterns. More on this class [later](wiki/FieldGraph).
+`FieldGraph` - immutable hierarchical set with some useful builder patterns. More on this class [later](FieldGraph).
 
 Base interface where most functionality is implemented is `HasFields`. It will require you to provide a field enum class
 and implement several simple methods: `getFieldsClass`, `getFields`, `setFields`, `ref` and `pull`. If your object has
