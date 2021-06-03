@@ -29,7 +29,7 @@ Helper methods for retrieving and initializing object attributes. `fieldGet` thr
 trying to read uninitialized attribute which greatly helps debugging wrongly initialized objects during development.
 On the other hand, `fieldSet` makes sure that the field describing the attribute being initialized is also properly set.
 
-**Example usage**: in objects getters and setters (see example in [[Getting started | Getting-started]])
+**Example usage**: in object's getters and setters (see example in [[Getting started | Getting-started]])
 
 ### `getIfPresent` / `getOptional`
 
