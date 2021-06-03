@@ -90,5 +90,5 @@ asynchronous `FieldsAsyncService`.
 "Strips" object from any fields not covered by given graph.
 
 **Example usage**: after object traveled through various parts of your app it may get `extend`-ed with additional attributes
-that are not suitable to return from current function (for example to prevent internal attributes to leak in API response) - in
+that are not suitable to return from current function (for example, to prevent internal attributes to leak in API response) - in
 that case, simply `intersect` object with "whitelisted" field graph to strip any extra attributes initialized
