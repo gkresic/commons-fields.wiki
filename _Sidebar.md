@@ -5,4 +5,5 @@
 - [[Supported operations | Supported-operations]]
 - [[Services]]
 - [[Advanced patterns | Advanced-patterns]]
+   - [[Optimized resolve | Optimized-resolve]]
    - [[Versatile modify | Versatile-modify]]
