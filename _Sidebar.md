@@ -4,5 +4,5 @@
 - [[Declaring graphs | Declaring-graphs]]
 - [[Supported operations | Supported-operations]]
 - [[Services]]
-- [[Usage patterns | Usage-patterns]]
+- [[Advanced patterns | Advanced-patterns]]
    - [[Versatile modify | Versatile-modify]]
