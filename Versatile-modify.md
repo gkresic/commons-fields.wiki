@@ -15,7 +15,7 @@ possible approach to this concept.
 ### Validation
 
 Often it's required to validate modified attributes before persisting them, but that validation may require access
-to attributes not included in ones being modified. In that case, in case you adopt `CRUDFieldsService` logic,
+to attributes not included in ones being modified. In that case, assuming you adopted `CRUDFieldsService` logic,
 one possible approach is to:
 
 1. clone object describing which entity is being modified
