@@ -7,3 +7,4 @@
 - [[Advanced patterns | Advanced-patterns]]
    - [[Optimized resolve | Optimized-resolve]]
    - [[Versatile modify | Versatile-modify]]
+   - [[Caching]]
