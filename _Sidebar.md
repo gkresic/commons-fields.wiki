@@ -8,3 +8,4 @@
    - [[Optimized resolve | Optimized-resolve]]
    - [[Versatile modify | Versatile-modify]]
    - [[Caching]]
+- [[Caveats]]
