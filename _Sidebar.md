@@ -2,6 +2,7 @@
 - [[Motivation]]
 - [[Getting started | Getting-started]]
 - [[Declaring graphs | Declaring-graphs]]
-- [[ Supported operations | Supported-operations]]
+- [[Supported operations | Supported-operations]]
 - [[Services]]
 - [[Usage patterns | Usage-patterns]]
+   - [[Versatile modify | Versatile-modify]]
