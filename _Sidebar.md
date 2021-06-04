@@ -4,3 +4,4 @@
 - [[Declaring graphs | Declaring-graphs]]
 - [[ Supported operations | Supported-operations]]
 - [[Services]]
+- [[Usage patterns | Usage-patterns]]
